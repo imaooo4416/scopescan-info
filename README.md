@@ -1,0 +1,2 @@
+# scopescan-info
+ScopeScanのサポートとプライバシーポリシー

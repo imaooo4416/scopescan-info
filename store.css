@@ -1,0 +1,144 @@
+:root {
+  color-scheme: light;
+  --ink: #0c293e;
+  --text: #314e60;
+  --sea: #006b60;
+  --rule: #d2e4e4;
+  --mist: #e7f7f5;
+  --mint: #90f0d4;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  color: var(--text);
+  line-height: 1.88;
+  -webkit-text-size-adjust: 100%;
+}
+* {box-sizing: border-box}
+body, h1, h2, h3, p, ol, dl, dd {margin: 0}
+html {scroll-padding-top: 25px}
+body {overflow-wrap: anywhere}
+.wrap {width: min(1100px, 88%); margin-inline: auto}
+a {color: var(--sea); text-decoration-thickness: 1px; text-underline-offset: 4px}
+a:hover {text-decoration-thickness: 2px; color: #003c37}
+:focus-visible {outline: solid 3px #02598b; outline-offset: 4px}
+.skip {position: absolute; top: -10rem; left: 10px; background: white; padding: 10px; z-index: 3}
+.skip:focus {top: 8px}
+h1, h2, h3, strong, dt, summary {color: var(--ink); font-weight: 700}
+.bar, .bar nav, .brand, .bottom {display: flex; align-items: center}
+.bar {justify-content: space-between; min-height: 78px}
+.mast a {text-decoration: none; color: var(--ink)}
+.brand {gap: 10px; font-size: 25px; font-weight: 730; letter-spacing: -.045em}
+.bar nav {gap: 32px; align-self: stretch; font-size: 15px; font-weight: 600}
+.bar nav a {display: flex; align-items: center; position: relative}
+.bar nav a:hover, .bar nav a[aria-current] {color: var(--sea)}
+.bar nav a[aria-current]::after {content:""; position:absolute; bottom: -7px; left: 0; right: 0; height: 3px; background: #008778; border-radius: 2px}
+.hero {background: var(--mist); position: relative; overflow: hidden}
+.hero::before {content:""; position: absolute; inset:0; background: radial-gradient(#95c9cc 1px, transparent 1.1px) 50% 50% / 20px 20px; mask-image: linear-gradient(95deg, transparent 40%, #0008 83%); pointer-events: none}
+.banner {display: grid; grid-template-columns: 1.42fr 1fr; gap: 4%; align-items: center; position: relative; min-height: 310px}
+.lead {padding-block: 44px}
+h1 {line-height: 1.35; font-size: clamp(32px, 3.65vw, 50px); letter-spacing: -.035em}
+.lead p {margin-top: 16px; font-size: 17px; font-weight: 500; max-width: 31em; line-height: 1.85}
+.lead .device {font-size: 15px; display: flex; align-items: center; column-gap: 9px; margin-top: 20px; color: var(--sea); font-weight: 650}
+.device svg {flex-shrink: 0}
+.art {width: 100%; max-width: 438px; position: relative; justify-self: center}
+.art img {width: 100%; display: block; height: auto}
+.lock {width: 24%; height: auto; position: absolute; bottom: 10%; right: 12%; filter: drop-shadow(0 4px 5px #13474924)}
+.jump {display: inline-block; font-weight: 650; margin-top: 18px; font-size: .97rem}
+.layout {display: grid; grid-template-columns: 24% 1fr; gap: 7%; align-items: start; padding-block: 58px 96px}
+.toc {position: sticky; top: 40px; align-self: start; display: flex; flex-direction: column; font-size: 15px}
+.toc p {font-weight: 650; margin-bottom: 14px; color: var(--ink); font-size: 16px}
+.toc a {display: flex; align-items: center; text-decoration: none; padding: 10px 4px 10px 18px; border-left: 2px solid var(--rule); color: var(--text)}
+.toc a:hover, .toc a:focus-visible, body:has(#start:target) [href="#start"], body:has(#files:target) [href="#files"], body:has(#faq:target) [href="#faq"], body:has(#contact:target) [href="#contact"], body:has(#capture:target) [href="#capture"], body:has(#share:target) [href="#share"], body:has(#diagnostics:target) [href="#diagnostics"], body:has(#issues:target) [href="#issues"], body:has(#delete:target) .toc [href="#delete"] {border-color: #008778; color: var(--sea); background: #f0f9f8}
+article {max-width: 740px; min-width: 0}
+section + section {margin-top: 52px; border-top: 1px solid var(--rule); padding-top: 44px}
+h2 {font-size: clamp(23px, 2.22vw, 30px); line-height: 1.5; margin-bottom: 18px; letter-spacing: -.015em}
+h3, dt {font-size: 18px; line-height: 1.65; margin-bottom: 6px}
+article p + p, .plain + p, dl + p, aside + p {margin-top: 15px}
+.steps {list-style: none; padding: 0; margin-top: 29px; counter-reset: step}
+.steps li {position: relative; padding-left: 55px; counter-increment: step}
+.steps li:not(:last-child) {padding-bottom: 27px}
+.steps li:not(:last-child)::after {content: ""; position: absolute; left: 16px; width: 2px; top: 38px; bottom: 6px; background: var(--rule)}
+.steps li::before {content: counter(step); position: absolute; left:0; top:-2px; display: grid; place-items: center; width:34px; height:34px; background: var(--ink); color: var(--mint); border-radius: 50%; font-weight: 700; font-variant-numeric: tabular-nums}
+.plain {padding-left: 1.65em; margin: 17px 0}
+.plain li {padding-left: .25em; margin: 6px 0}
+.plain li::marker {color: var(--sea); font-weight: 650}
+dt {margin-top: 26px}
+code {font-family: ui-monospace, Menlo, monospace; color: #075451; font-size: .94em; overflow-wrap: anywhere}
+aside {margin-block: 24px; border-left: 4px solid #08897a; background: #eff9f7; padding: 19px 24px; border-radius: 0 12px 12px 0}
+aside p {margin-top: 5px}
+.caution {border-color:#bc670a; background:#fff6e8}
+.caution strong {color: #783807}
+.contact-links {display:flex; align-items:center; flex-wrap:wrap; gap:14px 22px; margin-top:24px}
+.issues-link {background:var(--sea);color:white;text-decoration:none;padding:11px 20px;border-radius:10px;font-weight:650}
+.issues-link:hover {background:var(--ink);color:white}
+body:has(#ai:target) .toc [href="#ai"] {border-color:#008778;color:var(--sea);background:#f0f9f8}
+details {border-bottom: 1px solid var(--rule)}
+details:first-of-type {border-top: 1px solid var(--rule)}
+p + details {margin-top: 21px}
+summary {padding: 18px 38px 18px 0; line-height: 1.7; cursor: pointer; position: relative; list-style: none; font-size: 17px}
+summary::-webkit-details-marker {display:none}
+summary::after, summary::before {content:""; width:16px; height:2px; border-radius:2px; background:var(--sea); position:absolute; top: calc(50% - 1px); right: 7px}
+summary::before {transform: rotate(90deg)}
+details[open] summary::before {display: none}
+details[open] summary, summary:hover {color: var(--sea)}
+details p {padding: 0 30px 22px 0}
+footer {background: var(--ink); padding-block: 29px}
+.bottom {gap: 26px; flex-wrap: wrap; font-size: 14px}
+.bottom strong {margin-right: auto; font-size: 20px; color: white; letter-spacing: -.03em}
+.bottom a {color: #cefff5}
+.bottom a:focus-visible {outline-color: var(--mint)}
+@media (max-width: 950px) {
+  .wrap {width: 90%}
+  .banner {grid-template-columns: 1.55fr 1fr; gap: 1%; min-height: 270px}
+  .lead {padding-block: 34px}
+  .lead p {font-size: 16px}
+  .lead .device {font-size: 14px}
+  .layout {grid-template-columns: 27% 1fr; gap: 4%; padding-top: 40px}
+  .toc {font-size: 14px}
+  .toc a {padding-left: 10px}
+}
+@media (max-width: 760px) {
+  .layout {display: block; padding-block: 0 58px}
+  .toc {position: static; flex-flow: row wrap; padding-block: 17px; gap: 2px 24px; border-bottom: 1px solid var(--rule); margin-bottom: 32px}
+  .toc p {display: none}
+  .toc a {padding: 6px 0; color: var(--sea); font-weight: 600; border: 0; text-decoration: underline; text-underline-offset: 4px}
+  .bar {min-height: 68px}
+  .bar nav {gap: 18px; font-size: 14px}
+  .brand {font-size: 22px; gap: 8px}
+  .lead h1 {font-size: clamp(27px,4.8vw,34px)}
+  .lead .device {display: block}
+  .lead .device svg {display: none}
+}
+@media (max-width: 590px) {
+  .bar {flex-direction: column; align-items: flex-start; padding: 11px 0 0; gap: 0}
+  .bar nav {gap:22px}
+  .bar nav a {padding: 8px 0 10px}
+  .bar nav a[aria-current]::after {bottom: 0}
+  .brand svg {width: 26px; height: 26px}
+  .banner {display: flex; flex-direction: column; gap: 0}
+  .hero::before {mask-image: linear-gradient(transparent 35%,#0007)}
+  .lead {padding: 25px 0 6px; width: 100%}
+  .lead h1 {font-size: clamp(25px,7.5vw,33px)}
+  .lead p {margin-top: 11px; font-size: 15px}
+  .lead .device, .lead .jump {margin-top: 10px; font-size: 14px}
+  .art {width: min(240px,72%); margin: 0 auto 12px}
+  .toc {gap: 0 16px; padding-block: 12px}
+  .toc a {font-size: 13px; min-height: 40px}
+  .steps li {padding-left: 40px}
+  .steps li::before {width:28px; height:28px; top: 0; font-size: 14px}
+  .steps li:not(:last-child)::after {left: 13px; top: 34px}
+  h3, dt, summary {font-size: 16px}
+  section + section {margin-top: 34px; padding-top: 30px}
+  aside {padding: 16px}
+  details p {padding-right: 0}
+  .bottom {gap: 12px 24px}
+  .bottom strong {width:100%}
+}
+@media print {
+  .mast, .toc, .art, footer, .skip {display: none}
+  .wrap {width: 100%}
+  .banner, .layout {display: block; padding:0; min-height: 0}
+  .lead {padding: 0 0 24px}
+  article {max-width:none}
+  h2, h3, dt, summary {break-after: avoid}
+  body {font-size: 11pt}
+  section + section {margin-top: 18px; padding-top: 15px}
+}

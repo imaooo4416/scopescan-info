@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="部屋をスキャンし、2Dの間取りと3D形状をひとつのZIPにまとめて共有する手順をご案内します。">
+  <meta name="theme-color" content="#e7f7f5">
+  <title>サポート | ScopeScan</title>
+  <link rel="canonical" href="https://imaooo4416.github.io/scopescan-info/support.html">
+  <link rel="stylesheet" href="store.css">
+</head>
+<body class="support" id="top">
+<a href="#content" class="skip">本文へ移動</a>
+<header class="mast">
+  <div class="wrap bar">
+    <a class="brand" href="support.html" aria-label="ScopeScan サポートへ"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V6a3 3 0 013-3h6M24 3h6a3 3 0 013 3v6M3 24v6a3 3 0 003 3h6M24 33h6a3 3 0 003-3v-6"/><path fill="#8aebd5" d="M9 13.5 18 9l9 4.5V23l-9 4.5L9 23Z"/><path d="m9 13.5 9 4.8 9-4.8M18 18.3v8.9"/></svg>ScopeScan</a>
+    <nav aria-label="メイン">
+      <a href="support.html" aria-current="page">サポート</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+  </div>
+</header>
+<main id="content">
+  <div class="hero">
+    <div class="wrap banner">
+      <div class="lead">
+        <h1>ScopeScanの使い方</h1>
+        <p>部屋をスキャンし、2Dの間取りと3D形状をひとつのZIPにまとめて共有する手順をご案内します。</p>
+        <p class="device"><svg width="17" height="22" viewBox="0 0 17 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="2" y="1" width="13" height="20" rx="3"/><path d="M7 4h3M7 18h3"/></svg>スキャンにはiOS 17以降の<wbr>LiDAR搭載iPhoneが必要です。</p>
+      </div>
+      <div class="art" aria-hidden="true"><img src="room.svg" alt="" width="440" height="276">
+      </div>
+    </div>
+  </div>
+  <div class="wrap layout">
+    <nav class="toc" aria-label="ページ内の目次">
+      <p>このページの内容</p>
+      <a href="#start">ZIPで共有する手順</a>
+      <a href="#files">共有ファイルの選び方</a>
+      <a href="#ai">PCとAIで3Dモデルを作る</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+    <article aria-label="サポート">
+      <section id="start">
+        <h2>間取りをZIPで共有する</h2>
+        <p>写真や動画を残さずに、1部屋を記録する手順です。広い場所や長時間のスキャンも、「間取りのみ」で短く区切ることをおすすめします。</p>
+        <ol class="steps">
+          <li><h3>「間取りのみ」を選ぶ</h3>
+            <p>明るい室内で足元を確認し、iPhoneを縦に持ちます。「スキャンを開始」をタップし、初回はカメラの使用を許可してください。</p></li>
+          <li><h3>壁と出入口をゆっくり映す</h3>
+            <p>壁と床の境目、部屋の角、ドアや窓を順に映し、一周したら「ここで終了」を押します。</p></li>
+          <li><h3>間取りを作成して端末に保存する</h3>
+            <p>処理が終わったら「1 室で間取りを作成」をタップします。結果を確認し、<strong>「2D・3Dを端末に保存」</strong>をタップしてください。このモードでは自動保存されません。</p></li>
+          <li><h3>共有先を選ぶ</h3>
+            <p>「間取りと3D形状を共有（ZIP）」をタップします。iOSの共有画面で、AirDropや「ファイルに保存」など、利用できる共有先を選んでください。</p></li>
+        </ol>
+        <aside class="tip"><strong>カメラを使わずに試すには</strong>
+          <p>ホームで「2D・3Dの見本を見る」を選ぶと、架空の間取りを確認できます。「3Dマップを見る」で立体表示を試せます。見本で共有できるのは2DのJSONです。</p>
+        </aside>
+      </section>
+      <section id="files">
+        <h2>共有するファイルの選び方</h2>
+        <dl>
+          <dt>2Dの間取りだけを渡したい</dt>
+          <dd>「間取りだけを共有（JSON）」を選びます。壁やドア、開口部、窓などの位置をメートル単位で記録したデータです。画像や家具の情報は入りません。</dd>
+          <dt>部屋の高さや立体的な形も渡したい</dt>
+          <dd>「間取りのみ」で保存したZIPを使います。展開すると、<code>plan.json</code> に2Dの間取り、部屋ごとの <code>geometry.json</code> に3D形状が入っています。写真・動画・家具・USDZは含みません。</dd>
+          <dt>撮影した写真や動画も渡したい</dt>
+          <dd>「写真＋間取り」または「動画＋間取り」で記録し、「撮影データ一式を共有（ZIP）」を選びます。写真モードでは自動撮影できます。動画は「録画開始」を押すと無音で記録されます。撮影位置や検出した家具、取得できた深度なども含まれるので、渡す相手を確認してください。</dd>
+        </dl>
+      </section>
+      <section id="ai">
+        <h2>AIに家の3Dモデルを依頼する</h2>
+        <p>スキャンデータをパソコンに取り込み、例えばOpenAIやAnthropicのAIサービスに、家の3Dモデルの作成を相談する使い方もあります。</p>
+        <p><strong>AIサービスやPCアプリはScopeScanに付属しません。</strong>使うサービスやソフトはご自身で選びます。ScopeScanから外部AIへ自動でデータを送る機能はありません。</p>
+        <ol class="steps">
+          <li><h3>パソコンでZIPを展開する</h3>
+            <p>まずは「間取りのみ」のZIPがおすすめです。MacならAirDropで受け取れます。「ファイルに保存」でパソコンからも開ける場所に保存する方法もあります。受け取ったZIPを展開してください。</p></li>
+          <li><h3>必要なデータだけを選ぶ</h3>
+            <p>間取りには <code>plan.json</code>、壁の高さなどには各部屋の <code>geometry.json</code> を使います。複数の部屋で同じファイル名が並ぶ場合は、どの部屋のファイルか分かるよう、渡すコピーに部屋番号を付けてください。</p></li>
+          <li><h3>選んだAIに依頼する</h3>
+            <p>利用先がファイルの形式と容量に対応しているかを確認し、共有してよいデータだけを渡します。完成したモデルを直接出力できない場合は、作成手順やプログラムを相談する方法もあります。</p></li>
+        </ol>
+        <aside class="tip"><strong>AIへの依頼例</strong>
+          <p>「添付の間取りと部屋ごとの3D形状を使い、壁、窓、ドアの位置が分かる家の簡易3Dモデルを作りたいです。単位はメートルです。PCのブラウザで回転して見られる形にする方法を教えてください。足りない寸法や部屋のつながりは、推測で補う前に確認してください。」</p>
+        </aside>
+        <p>別々にスキャンした部屋や階は、位置関係の説明や手作業での調整が必要になることがあります。利用先によって対応形式や料金が異なり、正確な再現やモデルの完成は保証されません。</p>
+        <p><strong>外部に渡す前に</strong>、間取りを共有してよいか、利用先でどのように保存・利用されるかを確認してください。写真がなくても住まいの様子は分かります。撮影データ一式をそのまま渡さず、不要な映像や個人情報を除いてください。<a href="privacy.html#share">共有時の注意</a></p>
+      </section>
+      <section id="faq">
+        <h2>よくある質問</h2>
+        <details><summary>「スキャンを開始」を押しても始まりません。</summary>
+          <p>LiDARスキャナを搭載し、RoomPlanに対応したiPhoneが必要です。対応機種でカメラの許可がない場合は、表示された「設定を開く」から「Scope Scan」のカメラをオンにしてください。本体が高温のときは冷めてからやり直してください。</p></details>
+        <details><summary>スキャン中に本体が熱くなったら？</summary>
+          <p>同時に写真や動画を撮ると、発熱で撮影が休止したり、スキャンが止まったりすることがあります。操作できるうちに「ここで終了」を押し、間取りを作成して保存してください。処理が保留された場合はアプリを閉じずに本体が冷めるのを待ち、「処理を再開」を選んでください。</p></details>
+        <details><summary>複数の部屋や別の階をまとめられますか？</summary>
+          <p>同じ階では「隣室へ」を押し、カメラを隠さずに移動します。ボタンを押してから60秒以内に「次の部屋をスキャン」を開始してください。追跡が切れるとうまくつながらない場合があります。異なる階は分けてスキャンしてください。</p></details>
+        <details><summary>ZIPの共有ボタンが見つかりません。</summary>
+          <p>「間取りのみ」の場合は、結果画面で「2D・3Dを端末に保存」を先に押してください。保存した記録はホームの「端末内の記録を開く」から選べます。見本ではZIPを共有できません。</p></details>
+        <details><summary>保存したデータはどこで削除できますか？</summary>
+          <p>ホームの「端末内の記録を開く」で、対象の記録のごみ箱をタップし、「削除」を選びます。元に戻せません。共有先へ渡したコピーは残ります。<a href="privacy.html#delete">保存と削除の詳細</a></p></details>
+        <details><summary>3Dマップの家具や寸法が実際と違います。</summary>
+          <p>3Dマップは寸法に基づく簡易表示です。家具の検出には漏れがあり、壁の厚さや曲面も概略です。「間取りのみ」では家具を保存しません。家具の購入や施工に必要な寸法は別途実測してください。</p></details>
+      </section>
+      <section id="contact">
+        <h2>お問い合わせ</h2>
+        <p>ScopeScanの使い方に関するご質問や不具合のご報告は、GitHub Issuesで受け付けます。まず既存の質問を確認し、解決しない場合は「New issue」から投稿してください。投稿にはGitHubアカウントが必要です。</p>
+        <aside class="caution"><strong>投稿は誰でも閲覧できます。</strong>
+          <p>室内の写真や動画、間取り、ZIP・JSON、スクリーンショット、ログ、氏名・住所・連絡先、パスワードや認証情報は投稿しないでください。</p>
+        </aside>
+        <p>機種名、iOSのバージョン、選んだモード、どの操作で何が起きたかを、個人情報を含めずに文章でお知らせください。</p>
+        <details><summary>問い合わせの記入例</summary><p>iPhone 15 Pro、iOS 18。「間取りのみ」で1室を保存しました。別の日にスキャンした隣の部屋と、同じ間取り図にまとめられますか？</p></details>
+        <div class="contact-links">
+          <a class="issues-link" href="https://github.com/imaooo4416/scopescan-info/issues" rel="noreferrer">GitHub Issuesを開く <span aria-hidden="true">↗</span></a>
+          <a href="privacy.html#issues">問い合わせの取り扱いを確認する</a>
+        </div>
+      </section>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap bottom">
+    <strong>ScopeScan</strong>
+    <a href="privacy.html">プライバシーポリシー</a>
+    <a href="#top">先頭へ <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+</body>
+</html>
